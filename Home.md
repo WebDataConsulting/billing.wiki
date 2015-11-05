@@ -2,8 +2,6 @@ Welcome to the billing wiki!
 
 [Installing jBilling](Installing-jBilling)
 
-[Run jBilling](Run-jBilling)
-
 [Administer jBilling](Administer-jBilling)
 
 [Billing on jBilling](billing-jBilling)
