@@ -2,8 +2,8 @@
 
 1. Switch JAVA_HOME to JDK1.8
 2. Switch GRAILS_HOME to Grails 2.4.3
-3. Upgrade database using jBilling DB Upgrade Scripts:
-   `grails upgrade-db -user=jbilling -db=databaseName -dbVersion=3.2 -url="jdbc:postgresql://localhost:5432/databaseName"
+3. Upgrade database using jBilling DB Upgrade Scripts:  
+   `grails upgrade-db -user=jbilling -db=databaseName -dbVersion=3.2 -url="jdbc:postgresql://localhost:5432/databaseName"  
     grails upgrade-db -user=jbilling -db=databaseName -dbVersion=3.2 -url="jdbc:postgresql://localhost:5432/databaseName"`
 
 6. grails upgrade-db -user=jbilling -dbVersion=4.1 -pass=jbilling -url
