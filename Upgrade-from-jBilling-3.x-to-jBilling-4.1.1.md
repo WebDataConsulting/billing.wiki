@@ -11,4 +11,4 @@
 4. Resolve problems on the way.
 5. Replace their existing resources/design with new resources/design - jBilling Invoice design files
 6. Replace their existing resources/reports with new resources/reports - jBilling Report design files
-7. Upgrade the war using `grails war`
+7. Upgrade the jbilling.war using `grails war`
