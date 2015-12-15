@@ -16,7 +16,7 @@ This guide will help you carry out the translation of jBilling 4.1.x into your f
 1. "INSERT INTO international_description (table_id, foreign_id, psudo_column, language_id, content) VALUES (17, 5, 'description', (select max(l.id) from language l), *'Toutes les commandes'*);"
 1. Save the file
 1. Send both files to support@webdataconsulting.in OR
-1. You can directly build jBilling from source to apply the new language. For this, first you should add the [messages_xx.properties](https://github.com/WebDataConsulting/billing/tree/master/grails-app/i18n) and [entityNotifications_xx.properties](https://github.com/WebDataConsulting/billing/tree/master/src/java) then at last add the changeset that you have added in language.xml at the bottom of this file [jbilling-upgrade-4.1.xml](https://github.com/WebDataConsulting/billing/edit/master/descriptors/database/jbilling-upgrade-4.1.xml)
+1. You can directly build jBilling from source to apply the new language. For this, first you should add the [messages_xx.properties](https://github.com/WebDataConsulting/billing/tree/master/grails-app/i18n) and [entityNotifications_xx.properties](https://github.com/WebDataConsulting/billing/tree/master/src/java) then at last add the changeset that you have added in language.xml at the bottom of this file [jbilling-upgrade-4.1.xml](https://github.com/WebDataConsulting/billing/blob/master/descriptors/database/jbilling-upgrade-4.1.xml)
 
 Thank you!
 
