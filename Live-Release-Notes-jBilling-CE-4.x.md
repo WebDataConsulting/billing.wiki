@@ -74,19 +74,19 @@
 
 ## Improvement
 
-Add XML Marsller in Bootstrap.groovy
-EntityNotifications.properties in Portuguese, German, French language
-Update jbilling-upgrade-4.1.xml
-[53] - Add Chinese and INR currencies as a changeSet to jbilling-upgrade.xml
-Implemented re-usable method for pricingDate price resolution
-Missing attributes added in create sequence
-Added infrastructure for company specific ItemPriceDTO
-Refactored Base Dir method
-Fixed issues: Added debug logs and Removed unwanted files
-Web Data Purple theme
-[14] - Enable Disable Signup's on host
-Geb Tests - Sanity
-Init - Geb Tests
+* Add XML Marsller in Bootstrap.groovy
+* EntityNotifications.properties in Portuguese, German, French language
+* Update jbilling-upgrade-4.1.xml
+* [53] - Add Chinese and INR currencies as a changeSet to jbilling-upgrade.xml
+* Implemented re-usable method for pricingDate price resolution
+* Missing attributes added in create sequence
+* Added infrastructure for company specific ItemPriceDTO
+* Refactored Base Dir method
+* Fixed issues: Added debug logs and Removed unwanted files
+* Web Data Purple theme
+* [14] - Enable Disable Signup's on host
+* Geb Tests - Sanity
+* Init - Geb Tests
 
 
 
