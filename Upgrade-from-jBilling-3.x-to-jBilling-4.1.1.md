@@ -12,3 +12,8 @@
 5. Replace their existing resources/design with new resources/design - jBilling Invoice design files
 6. Replace their existing resources/reports with new resources/reports - jBilling Report design files
 7. Upgrade the jbilling.war using `grails war`
+
+Thank you!
+
+From: [Web Data Technologies LLP](www.webdatatechnologies.in).
+For World Class jBilling Support contact us: [jBilling Support](mailto: support@webdatatechnologies)
