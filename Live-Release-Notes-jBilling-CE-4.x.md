@@ -3,14 +3,26 @@
 ## Brief
 * We have added a couple of new large innovative feature in this Release. These features actually make the CE Edition useful for real business. There are numerous bug fixes as is the case with Community Edition. We have added a suite of Geb/Spock Tests that will help us quality test our release.
 
-## New Features
+## Large Enhancements
 * 1. jBilling Metrics (Under Development) (NEW)
-* 1. Discounts Redesign (NEW)
+* 1. Discounts Redesign - Usage based discounts, Variable Discounts (NEW)
 * 1. Rest API Mapping (4.1.1) - Representational State Transfer (ReST) is the software architectural style of the World Wide Web.When Web services use ReST architecture, they are called ReSTful APIs (Application Programming Interfaces) or ReST APIs
 * 1. Entity Specific Prices (4.1.1)
 * 1. Product-historical-pricing (4.1.1) - From view perspective we are replacing existing price column with new price column in which we use calendar for selecting multiple date for which we are adding price of product. We can add one currency for multiple companies for the same date but only for single date only one currency and price can be set for particular company
 
-## Bug Fixes
+## Small and Medium Enhancements
+
+* Translation in Portuguese, German, French language
+* [53] - Add Chinese and INR currencies as a changeSet to jbilling-upgrade.xml
+* Implemented re-usable method for pricingDate price resolution
+* Added infrastructure for company specific ItemPriceDTO
+* Refactored Base Dir method
+* Fixed issues: Added debug logs and Removed unwanted files
+* Web Data Purple theme
+* [14] - Enable Disable Signup's on host
+* Geb Tests - Sanity
+
+## Numerous Bug Fixes
 * Modified data type of column date_val for mysql database
 * Included Mediation related fixes, Mysql database related fixes
 * Download PDF issue resolved on hsql database
@@ -72,21 +84,6 @@
 * [5] - Root company can not impersonate child company.
 * Prepare-test against MySQL database issues resolved
 
-## Improvement
-
-* Add XML Marsller in Bootstrap.groovy
-* EntityNotifications.properties in Portuguese, German, French language
-* Update jbilling-upgrade-4.1.xml
-* [53] - Add Chinese and INR currencies as a changeSet to jbilling-upgrade.xml
-* Implemented re-usable method for pricingDate price resolution
-* Missing attributes added in create sequence
-* Added infrastructure for company specific ItemPriceDTO
-* Refactored Base Dir method
-* Fixed issues: Added debug logs and Removed unwanted files
-* Web Data Purple theme
-* [14] - Enable Disable Signup's on host
-* Geb Tests - Sanity
-* Init - Geb Tests
 
 
 
