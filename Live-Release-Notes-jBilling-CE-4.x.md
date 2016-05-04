@@ -1,14 +1,15 @@
 # Community­ Version 4.1.1
 
 ## Brief
-* We have added a couple of new large innovative feature in this Release. These features actually make the CE Edition useful for real business. There are numerous bug fixes as is the case with Community Edition. We have added a suite of Geb/Spock Tests that will help us quality test our release.
+
+We have added a couple of new large innovative feature in this Release. These features actually make the CE Edition useful for real business. There are numerous bug fixes as is the case with Community Edition. We have added a suite of Geb/Spock Tests that will help us quality test our release.
 
 ## Large Enhancements
-* 1. jBilling Metrics (Under Development) (NEW)
-* 1. Discounts Redesign - Usage based discounts, Variable Discounts (NEW)
-* 1. Rest API Mapping (4.1.1) - Representational State Transfer (ReST) is the software architectural style of the World Wide Web.When Web services use ReST architecture, they are called ReSTful APIs (Application Programming Interfaces) or ReST APIs
-* 1. Entity Specific Prices (4.1.1)
-* 1. Product-historical-pricing (4.1.1) - From view perspective we are replacing existing price column with new price column in which we use calendar for selecting multiple date for which we are adding price of product. We can add one currency for multiple companies for the same date but only for single date only one currency and price can be set for particular company
+* jBilling Metrics (Under Development) (NEW)
+* Discounts Redesign - Usage based discounts, Variable Discounts (NEW)
+* Rest API Mapping (4.1.1) - Representational State Transfer (ReST) is the software architectural style of the World Wide Web.When Web services use ReST architecture, they are called ReSTful APIs (Application Programming Interfaces) or ReST APIs
+* Entity Specific Prices (4.1.1)
+* Product-historical-pricing (4.1.1) - From view perspective we are replacing existing price column with new price column in which we use calendar for selecting multiple date for which we are adding price of product. We can add one currency for multiple companies for the same date but only for single date only one currency and price can be set for particular company
 
 ## Small and Medium Enhancements
 
