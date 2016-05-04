@@ -6,5 +6,5 @@ You can log bugs [here](https://github.com/WebDataConsulting/billing/issues). An
 
 It does require a lot of creativity and product knowledge to squeeze of a jBilling deployment because of its vast configuration possibilities. And we are here to help.
 
-@webdataconsult
+[WebData@Twitter](https://twitter.com/WebDataConsult)
 Thanks
