@@ -21,6 +21,6 @@ This guide will help you carry out the translation of jBilling 4.1.x into your f
 Thank you!
 
 From: [Web Data Technologies LLP](www.webdatatechnologies.in).
-For World Class jBilling Support contact us: [jBilling Support](mailto: support@webdataconsulting.in)
+For World Class jBilling Support contact us here: [jBilling Support](mailto: support@webdataconsulting.in)
 
 Try our support. It will be 100 times better than the official support at the same cost.
