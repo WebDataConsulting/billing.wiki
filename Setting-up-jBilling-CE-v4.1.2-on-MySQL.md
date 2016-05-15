@@ -1,1 +1,0 @@
-https://docs.google.com/document/d/1SKq5BwYcU6qb0XGcdgzrCT5VgcN5PcWSm9IiAHfNKOg/edit?userstoinvite=louis.yssel@gmail.com&ts=57388a06&actionButton=1
