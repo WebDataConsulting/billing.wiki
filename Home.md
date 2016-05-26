@@ -2,6 +2,8 @@
 
 We are a professional services company enhancing, developing and providing services on the [jBilling Community Edition 4.1](https://github.com/WebDataConsulting/billing).
 
+> Our jBilling based Billing Solution is suitable for all kinds of Billing Requirements on earth, including Telecommunications and Energy Companies.
+
 ### Important features/plugins provided with this edition include:
 
 1. Product and Assets Management
@@ -26,4 +28,8 @@ We are a professional services company enhancing, developing and providing servi
 1. Internal Events and Notifications based on Events
 1. Support for all languages and currencies with built in modules that support translated language files and currency conversion rates
 1. Account Types for grouping of customers and variation of services based on account types
-1. Customizable and Flexible billing for pre-paid, post-paid, convergent billing
+1. Customisable and Flexible billing for pre-paid, post-paid, convergent billing
+
+There are a dozen other small and medium features that may not be listed here for sake of de-cluttering. 
+
+
