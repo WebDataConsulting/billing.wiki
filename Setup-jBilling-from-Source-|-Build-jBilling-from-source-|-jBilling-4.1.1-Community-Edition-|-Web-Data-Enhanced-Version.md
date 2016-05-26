@@ -1,12 +1,12 @@
 ## Links
 
-### jBilling Community Edition 4.1.1
-
-[Sourceforge (src)](https://sourceforge.net/projects/jbilling/files/jbilling%20Latest%20Stable/jbilling-4.1.1/jbilling-community-4.1.1-src.zip/download)
-
 ### jBilling Community Edition Enhanced + Bug Fixes 
 
 [From WebDataTechnologies.in](https://github.com/WebDataConsulting/billing/zipball/master)
+
+### jBilling Community Edition 4.1.1
+
+[Sourceforge (src)](https://sourceforge.net/projects/jbilling/files/jbilling%20Latest%20Stable/jbilling-4.1.1/jbilling-community-4.1.1-src.zip/download)
 
 ## Requirements
 ### Java Version 1.8 or JDK 8
@@ -41,4 +41,3 @@ When building from source, jBilling defaults to PostgresSQL database, a very rob
 ### Setup Database
 1. if you followed the Postgres Specific configuration steps in the link [here](https://github.com/WebDataConsulting/billing/blob/master/README.md), you should be ready to run db initialization scripts
 1. At the jBilling installation directory, run the command: `grails prepare-test`. This should initialize the POstgres Database `jbilling_test` with a set of Test Data and 3 Test Companies. If you wanted a blank jBilling without any test companies, run `grails prepare-test -init` instead.
-
