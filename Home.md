@@ -2,7 +2,7 @@
 
 We are a professional services company enhancing, developing and providing services on the [jBilling Community Edition 4.1](https://github.com/WebDataConsulting/billing).
 
-> Our jBilling based Billing Solution is suitable for all kinds of Billing Requirements on earth, including Telecommunications and Energy Companies.
+# Our jBilling based Billing Solution is suitable for all kinds of Billing Requirements on earth, including Telecommunications and Energy Companies.
 
 ### Important features/plugins provided with this edition include:
 
