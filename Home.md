@@ -26,4 +26,4 @@ We are a professional services company enhancing, developing and providing servi
 1. Internal Events and Notifications based on Events
 1. Support for all languages and currencies with built in modules that support translated language files and currency conversion rates
 1. Account Types for grouping of customers and variation of services based on account types
-1. Customizable and Flexible billing for pre-paid, post-paid, recurring billing
+1. Customizable and Flexible billing for pre-paid, post-paid, convergent billing
