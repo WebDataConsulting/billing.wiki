@@ -41,3 +41,17 @@ When building from source, jBilling defaults to PostgresSQL database, a very rob
 ### Setup Database
 1. if you followed the Postgres Specific configuration steps in the link [here](https://github.com/WebDataConsulting/billing/blob/master/README.md), you should be ready to run db initialization scripts
 1. At the jBilling installation directory, run the command: `grails prepare-test`. This should initialize the POstgres Database `jbilling_test` with a set of Test Data and 3 Test Companies. If you wanted a blank jBilling without any test companies, run `grails prepare-test -init` instead.
+
+### Run jBilling
+
+1. Simply run the command `grails run-app` or use the included scripts `startup.sh` or `startup.bat` as the case may be at the installation directory and you should be all set.
+
+The default password for the test data for Prancing Pony company is username: admin, password: 123qwe
+
+You should be able to login on your local machine at http://localhost:8080/jbilling
+
+### Signup a company
+
+1. Go to http://localhost:8080/jbilling/signup
+1. Enter all the details
+1. The password is emailed to the email id provided if your local machine is capable of sending emails. If not you can locate the reset password url in a text file located at `jBilling-community-4.1.x/resources/emails_sent.txt`
