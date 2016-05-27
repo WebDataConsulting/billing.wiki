@@ -55,3 +55,5 @@ You should be able to login on your local machine at http://localhost:8080/jbill
 1. Go to http://localhost:8080/jbilling/signup
 1. Enter all the details
 1. The password is emailed to the email id provided if your local machine is capable of sending emails. If not you can locate the reset password url in a text file located at `jBilling-community-4.1.x/resources/emails_sent.txt`
+
+### Please leave a comment by creating an issue [here](https://github.com/WebDataConsulting/billing/issues/new). THANK YOU !.
