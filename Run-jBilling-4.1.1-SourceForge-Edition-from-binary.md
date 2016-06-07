@@ -37,14 +37,14 @@ When building from source, jBilling defaults to PostgresSQL database, a very rob
 1. At the jBilling installation directory, run the command: `grails prepare-test`. This should initialize the POstgres Database `jbilling_test` with a set of Test Data and 3 Test Companies. If you wanted a blank jBilling without any test companies, run `grails prepare-test -init` instead.
 1. For postgres, using the scripts at https://github.com/WebDataConsulting/billing/tree/master/build/jbilling-4.1.1-db-scripts-postgres.zip
 1. Initialize a blank postgres Database from the scripts here in the sequence as follows:
-** jbilling-init_data
-* jbilling-schema-base
-* jbilling-schema-FKs
-* jbilling-upgrade-3.2
-* jbilling-upgrade-3.3
-* jbilling-upgrade-3.4
-* jbilling-upgrade-4.0
-* jbilling-upgrade-4.1
+    2. jbilling-init_data
+    2. jbilling-schema-base
+    2. jbilling-schema-FKs
+    2. jbilling-upgrade-3.2
+    2. jbilling-upgrade-3.3
+    2. jbilling-upgrade-3.4
+    2. jbilling-upgrade-4.0
+    2. jbilling-upgrade-4.1
 1. Edit the file jbilling-community-4.1.x/jbilling/DataSource.groovy and use postgres specific dataSource properties
 
 ### Run jBilling
