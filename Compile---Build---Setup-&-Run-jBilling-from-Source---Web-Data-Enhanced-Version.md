@@ -1,4 +1,4 @@
-#Compile / #Build / #Setup / #Run #jBilling 4.1.x from Source | jBilling 4.1.1 Community Edition | Web Data Enhanced Version
+# Compile / Build / Setup / Run jBilling 4.1.x from Source | jBilling 4.1.1 Community Edition | Web Data Enhanced Version
 
 ## Links
 
