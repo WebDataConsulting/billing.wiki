@@ -1,1 +1,1 @@
-1. [Billing Process and its Functions - User Guide](BillingProcess)
+1. [Billing Process and its Functions - User Guide](Billing-Process-and-its-functions)
