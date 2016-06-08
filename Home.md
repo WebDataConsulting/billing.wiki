@@ -1,8 +1,6 @@
 # Welcome to the #jBilling wiki by [Web Data Technologies](www.webdatatechnologies.in).
 
-We are a professional services company enhancing, developing and providing services on the [jBilling Community Edition 4.1](https://github.com/WebDataConsulting/billing).
-
-## Our jBilling 4.1.1 based billing solution is suitable for all kinds of Billing Requirements on earth, including Telecommunications and Energy Companies.
+## Our billing solution is suitable for all Billing Requirements, including Telecommunications and Energy Billing
 
 ### Important features/plugins provided with this edition include:
 
