@@ -17,7 +17,7 @@ GST Plugin is applied at order processing level because the customer would like 
 
 The setup is complete.
 
-Show example 
+## Show example 
 
 1. Create a new Customer
 1. Create an Order for the customer
@@ -27,5 +27,5 @@ Show example
 1. Save the order. The order is saved with appropriate GST rate pre-applied to the order
 1. Any changes to the order will have the gst recalculated and applied
 
-Add Screenshots
+## Add Screenshots
 
