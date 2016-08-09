@@ -1,4 +1,4 @@
-# GST Plugin
+# GST Tax Plugin
 
 ## What does it do
 
