@@ -27,7 +27,7 @@ The setup is complete.
 1. Save the order. The order is saved with appropriate GST rate pre-applied to the order
 1. Any changes to the order will have the gst recalculated and applied
 
-## Screenshots - Using the GSTTaxTask in Web Data Billing based on CE jB-4.1.1
+## Screenshots - Using the GSTTaxTask in CE jB-4.1.1
 
 ![Configure GSTTax Plugin](https://drive.google.com/open?id=0B2EfTdeMMitKT1lRdGdLWnVfb2M)
 
