@@ -4,7 +4,7 @@
 
 GST Plugin is a re-useable component, that can be configured as a Plugin to apply GST Rate on orders at real time. It multiplies the item quantity with price and applies a gst item to an order.
 
-GST Plugin is applied at order processing level because the customer would like to know the proforma order total. Ideally, this tax is best applied or calculated at the Invoice level because orders may be recurring and the vat rate may vary with time.
+GST Plugin is applied at order processing level because the customer would like to know the proforma order total. 
 
 ## Setup
 
