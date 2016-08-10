@@ -29,11 +29,8 @@ The setup is complete.
 
 ## Screenshots - Using the GSTTaxTask in CE jB-4.1.1
 
-![Configure GSTTax Plugin](https://drive.google.com/open?id=0B2EfTdeMMitKT1lRdGdLWnVfb2M)
 https://drive.google.com/open?id=0B2EfTdeMMitKT1lRdGdLWnVfb2M
 
-![Add any Product to an order](https://drive.google.com/open?id=0B2EfTdeMMitKb3hvdlplVVM1Mms)
 https://drive.google.com/open?id=0B2EfTdeMMitKb3hvdlplVVM1Mms
 
-![GST Gets Added To the Order Automatically](https://drive.google.com/open?id=0B2EfTdeMMitKUXYyeXc1cmFiNkk)
 https://drive.google.com/open?id=0B2EfTdeMMitKUXYyeXc1cmFiNkk
