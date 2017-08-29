@@ -28,7 +28,7 @@ DELETE is used to delete an existing record.
 
 /customer/2
 
-The above URI should be supported for following resources:
+The above capabilities are supported for following resources:
 
 1. Customer
 1. Partner/Agent
