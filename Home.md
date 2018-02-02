@@ -4,32 +4,41 @@
 
 ### Important features/plugins provided with this edition include:
 
-1. SOAP and ReST API Support for integration
-1. Products and Assets Management
-1. Customers and Order Management
+1. API - SOAP and ReST API Support for integration
+1. Product Catalogue - Category, Products, Assets, Product Dependencies
 1. Pricing History and Date specific product pricing 
-1. Simple Mediation module
-1. Invoice Delivery (Email PDF)
-1. Notifications (Admin, Customer Invoice Order Credit Card etc and many others)
-1. SMS Notifications
-1. TAP File Support
-1. BSCS File Support
+1. Customers and Order Management
+1. Invoicing and Payments Collection
+1. Customized Invoice design
+1. Dunning or Collection or Ageing
+1. Rating, Charging and Mediation
+1. Notifications (Email, SMS, Attachments) to various stakeholders (Admin, Customer, Parent Customer, Reseller etc.)
 1. Ability to define HTML Notifications and Reusable Templates for Notifications
-1. Meta-field / Meta-field groups & Enumerations as Data Types
-1. Resellers and Agents modules
-1. Completely Modular & Plugin based architecture
-1. Automated Payments Processing using Payment Plugins and modules 
-1. Multilingual - Additional language support can be added
+1. Notifications Archiving - Browseable archive of all notifications with timestamp
+1. Custom Data Types & Fields using Enumerations and Meta-field groups/Meta-fields
+1. Reseller and Agents modules
+1. Completely extensible Modular & Plugin based architecture
+1. Automated Payments Processing using Payment Plugins and modules
+1. Payment Integration with Paypal, Stripe, Razorpay
+1. Multilingual - Additional languages support can be added for free quite soon
 1. Account Types for grouping of customers and variation of services based on account types
-1. Customisable and Flexible billing for pre-paid, post-paid, convergent billing
+1. Customizable and Flexible billing for pre-paid, post-paid, convergent billing
 1. Plans and Product Bundles/Add-Ons
-1. Role and Permissions based Access Control
 1. Usage based Pricing
-1. Rate Cards and Rule based matching
-1. Customer specific prices
+1. Customer, Company and Plan specific pricing
+1. Rate Cards and Rule based rating
 1. Advanced Mediation (High performance multi-core)
 1. Provisioning Integration
 1. Usage Based Discounts
+1. CUG - Closed User Group for sharing of Plan bundles
+1. Dashboard for billing statistics
+1. Redis & Mongo DB for data and document archival
+1. SMS Based Notifications
+1. Upload data - Quickly get started by uploading Customer, Product, Payments and Invoices for your existing system
+1. Peak Non Peak Pricing - Day of the week, Hour of the day, Day of the year 
+1. Token based authentication
+1. Quick-books Integration
+1. Pricing via Product Units 
 
 There are a dozen other big and medium features that may not be listed here for sake of de-cluttering. 
 
