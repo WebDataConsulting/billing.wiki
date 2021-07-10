@@ -1,6 +1,6 @@
 # Welcome to the wiki by [Web Data Technologies](https://www.webdatatechnologies.in)
 
-## Our billing solution is suitable for all Billing Requirements, including Telecommunications and Energy Billing
+## Suitable for all Billing Requirements for Telecommunications and Energy industries.
 
 ### Important features/plugins provided with this edition include:
 
