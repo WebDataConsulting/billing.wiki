@@ -39,6 +39,10 @@
 1. Token based authentication
 1. Quick-books Integration
 1. Pricing via Product Units 
+1. Payment Integrations
+1.1. Stripe
+1.1. Xero
+1.1. CardConnect
 
 There are a dozen other big and medium features that may not be listed here for sake of de-cluttering. 
 
