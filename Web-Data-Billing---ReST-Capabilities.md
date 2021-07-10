@@ -1,4 +1,4 @@
-# Web Data Billing - ReST Capabilities ([API Documentation](https://simplebilling.in:8443/apidocs/index.html))
+# Web Data Billing - ReST Capabilities ([API Documentation]())
 
 ## Overview
 
