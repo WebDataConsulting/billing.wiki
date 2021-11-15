@@ -48,6 +48,7 @@
 1.1. CardConnect 
 1.1. Razor Pay
 1.1. BPoint Payments
+1. Tax Integration
 
 There are a dozen other big and medium features that may not be listed here for sake of de-cluttering. 
 
