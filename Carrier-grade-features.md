@@ -27,6 +27,7 @@
 1. Usage based Pricing
 1. Customer, Company and Plan specific pricing
 1. Rate Cards and Rule based rating
+* Supports Best Match, Regex Matches
 1. Advanced Mediation (High performance multi-core)
 1. Provisioning Integration
 1. Usage Based Discounts
@@ -38,20 +39,20 @@
 1. Peak Non Peak Pricing - Day of the week, Hour of the day, Day of the year 
 1. Token based authentication #JWT
 1. Accounting Integrations
-1.1 Quick-books 
-1.1 Xero 
-1.1 Zoho Books
-1.1 Tally 
+* Quick-books 
+* Xero 
+* Zoho Books
+* Tally 
 1. Pricing via Product Units 
 1. Payment Integrations
-1.1. Stripe
-1.1. Xero
-1.1. CardConnect 
-1.1. RazorPay
-1.1. BPoint Payments
+*  Stripe
+*  Xero
+*  CardConnect 
+*  RazorPay
+*  BPoint Payments
 1. Tax Integration
-1.1 CCH
-1.1 Suretax
+*  CCH
+*  Suretax
 
 There are a dozen other big and medium features that may not be listed here for sake of de-cluttering. 
 
