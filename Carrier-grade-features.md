@@ -37,18 +37,21 @@
 1. Upload data - Quickly get started by uploading Customer, Product, Payments and Invoices for your existing system
 1. Peak Non Peak Pricing - Day of the week, Hour of the day, Day of the year 
 1. Token based authentication #JWT
-1. Quick-books Accounting Integration
-1. Zoho Books Accounting Integration
-1. Tally Accounting Integration
-1. Xero Accounting Integration
+1. Accounting Integrations
+1.1 Quick-books 
+1.1 Xero 
+1.1 Zoho Books
+1.1 Tally 
 1. Pricing via Product Units 
 1. Payment Integrations
 1.1. Stripe
 1.1. Xero
 1.1. CardConnect 
-1.1. Razor Pay
+1.1. RazorPay
 1.1. BPoint Payments
 1. Tax Integration
+1.1 CCH
+1.1 Suretax
 
 There are a dozen other big and medium features that may not be listed here for sake of de-cluttering. 
 
