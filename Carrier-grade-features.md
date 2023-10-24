@@ -42,7 +42,7 @@
 * Quick-books 
 * Xero 
 * Zoho Books
-* Tally 
+* Tally (Under development, not released yet)
 1. Pricing via Product Units 
 1. Payment Integrations
 *  Stripe
@@ -52,7 +52,7 @@
 *  BPoint Payments
 1. Tax Integration
 *  CCH
-*  Suretax
+*  Suretax (Under development, not released yet)
 
 There are a dozen other big and medium features that may not be listed here for sake of de-cluttering. 
 
